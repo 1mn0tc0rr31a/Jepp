@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nossos Trabalhos | Catálogo</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#e8dfcc; --surface:#f4eee0; --text:#231d16; --muted:#6b5d4a;
+  --accent:#5c4a33; --accent-text:#f4eee0; --border:#c9bb9f; --hero:#d4c6a8;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#17130e; --surface:#221c14; --text:#e8dfcc; --muted:#a8997f;
+    --accent:#c9b78f; --accent-text:#17130e; --border:#3a3226; --hero:#2a2318;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#17130e; --surface:#221c14; --text:#e8dfcc; --muted:#a8997f;
+  --accent:#c9b78f; --accent-text:#17130e; --border:#3a3226; --hero:#2a2318;
+}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15;margin:0;letter-spacing:-.01em}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px max(20px,calc((100% - 1000px)/2));background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:saturate(180%) blur(14px);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--border)}
+.logo{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:1.25rem;color:inherit;text-decoration:none}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-text);padding:11px 24px;border-radius:999px;text-decoration:none;font:inherit;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.14);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.btn.ghost{background:transparent;color:var(--text);border-color:var(--border);box-shadow:none}
+.hero{text-align:center;padding:96px 20px 80px;background:radial-gradient(ellipse at 50% 0%,var(--hero),transparent 70%)}
+.hero h1{font-size:clamp(2.5rem,7.5vw,4.4rem);max-width:800px;margin:0 auto 20px}
+.hero p{color:var(--muted);max-width:540px;margin:0 auto;font-size:1.2rem}
+section{max-width:1000px;margin:0 auto;padding:64px 20px}
+section h2{text-align:center;font-size:clamp(1.8rem,5vw,2.5rem);margin-bottom:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:14px 14px 18px;text-align:left;color:inherit;text-decoration:none;display:block;box-shadow:0 1px 2px rgba(0,0,0,.05),0 10px 28px rgba(0,0,0,.08);transition:transform .2s,box-shadow .2s;animation:rise .5s both}
+a.card:hover{transform:translateY(-6px);box-shadow:0 2px 4px rgba(0,0,0,.06),0 18px 40px rgba(0,0,0,.16)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.card{animation:none}.btn,.card{transition:none}html{scroll-behavior:auto}}
+.card svg{width:100%;height:auto;display:block;border-radius:16px;margin-bottom:16px}
+.card h3{font-size:1.25rem;margin:0 6px 6px}
+.card p{color:var(--muted);margin:0 6px 12px;font-size:.95rem}
+.card .go{display:inline-block;margin:0 6px;color:var(--accent);font-weight:600;font-size:.95rem}
+.card .btn{margin:4px 6px 0}
+.cat-head{text-align:center;max-width:640px;margin:0 auto 36px}
+.cat-head p{color:var(--muted);font-size:1.1rem}
+.cat-head h2{margin-bottom:12px}
+.actions{text-align:center;margin-top:44px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.contact{text-align:center}
+.contact>p{color:var(--muted);margin:-16px auto 32px;max-width:480px}
+footer{text-align:center;color:var(--muted);padding:28px 20px 36px;font-size:.85rem;border-top:1px solid var(--border)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#">Nossos Trabalhos</a>
+  <a class="btn" href="#contato">Contato</a>
+</header>
+
+<main id="home">
+  <div class="hero">
+    <h1>Do móvel sob medida ao olhar perfeito</h1>
+    <p>Escolha um serviço e veja o catálogo com tudo o que podemos fazer para você.</p>
+  </div>
+  <section>
+    <h2>Nossos catálogos</h2>
+    <div class="grid" id="services"></div>
+  </section>
+  <section id="contato" class="contact">
+    <h2>Fale com a gente</h2>
+    <p>Chame a marcenaria no WhatsApp ou siga os outros serviços no Instagram.</p>
+    <div class="grid">
+      <div class="card"><h3>Marcenaria</h3><p>WhatsApp: (85) 98715-7615</p><a class="btn" href="https://wa.me/5585987157615" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+      <div class="card"><h3>Sobrancelhas</h3><p>@arynaabreusobrancelhas</p><a class="btn" href="https://www.instagram.com/arynaabreusobrancelhas" target="_blank" rel="noopener">Abrir Instagram</a></div>
+      <div class="card"><h3>Cílios</h3><p>@veronicanogueiraaa</p><a class="btn" href="https://www.instagram.com/veronicanogueiraaa" target="_blank" rel="noopener">Abrir Instagram</a></div>
+      <div class="card"><h3>Roupas</h3><p>@bella_vibe_tshirt</p><a class="btn" href="https://www.instagram.com/bella_vibe_tshirt" target="_blank" rel="noopener">Abrir Instagram</a></div>
+    </div>
+  </section>
+</main>
+
+<main id="catalog" hidden>
+  <section>
+    <div class="cat-head">
+      <h2 id="cat-title"></h2>
+      <p id="cat-desc"></p>
+    </div>
+    <div class="grid" id="items"></div>
+    <div class="actions">
+      <a class="btn ghost" href="#">← Voltar</a>
+      <a class="btn" id="cat-wa" href="#" target="_blank" rel="noopener">Ver no Instagram</a>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Nossos Trabalhos · Maracanaú, CE</footer>
+
+<script>
+const BG=["#cfe3dc","#f5d9c8","#d9d6f0","#f7e6a8","#cde6c0","#f4cfd8","#cfe0f4"]; let nb=0;
+const svg = c => `<svg viewBox="0 0 200 130" role="img" aria-hidden="true"><rect width="200" height="130" fill="${BG[nb++%BG.length]}"/>${c}</svg>`;
+const wood = (x,y,w,h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="#b8742f"/>`;
+const line = (x1,y1,x2,y2,c="#f3d9a8",w=3) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
+const eye = (cy=88) => `<path d="M58 ${cy} Q100 ${cy-27} 142 ${cy} Q100 ${cy+25} 58 ${cy}Z" fill="#fff" stroke="#3a2a22" stroke-width="3"/><circle cx="100" cy="${cy}" r="11" fill="#2f8f83"/><circle cx="100" cy="${cy}" r="5" fill="#1b1b1b"/>`;
+const brow = (d,w=9,extra="") => svg(`<path d="${d}" fill="none" stroke="#6b3f1d" stroke-width="${w}" stroke-linecap="round"/>${extra}${eye(92)}`);
+const lashes = (n,len,w=3) => {
+  let s = "";
+  for (let i=0;i<n;i++){
+    const t=(i+.5)/n, x=(1-t)**2*58+2*t*(1-t)*100+t*t*142, y=(1-t)**2*88+2*t*(1-t)*61+t*t*88;
+    s += line(x,y,x+(x-100)/42*len*.7,y-len,"#2a1b3d",w);
+  }
+  return svg(s+eye(88));
+};
+const wardrobe = svg(wood(55,18,90,92)+`<rect x="62" y="25" width="37" height="78" fill="none" stroke="#f3d9a8" stroke-width="3"/><rect x="101" y="25" width="37" height="78" fill="none" stroke="#f3d9a8" stroke-width="3"/><circle cx="94" cy="65" r="3" fill="#f6d36b"/><circle cx="106" cy="65" r="3" fill="#f6d36b"/>`);
+const kitchen = svg(wood(28,20,144,32)+wood(28,74,144,38)+`<rect x="24" y="66" width="152" height="8" fill="#5b3a1a"/>`+line(64,24,64,48)+line(100,24,100,48)+line(136,24,136,48)+line(64,78,64,108)+line(100,78,100,108)+line(136,78,136,108));
+const bed = svg(wood(38,32,12,66)+'<rect x="38" y="70" width="124" height="22" rx="4" fill="#5b7fd6"/>'+`<rect x="56" y="56" width="32" height="15" rx="6" fill="#fff"/><rect x="150" y="92" width="10" height="14" fill="#5b3a1a"/><rect x="38" y="92" width="10" height="14" fill="#5b3a1a"/>`);
+const table = svg(wood(45,54,110,10)+wood(56,64,8,46)+wood(136,64,8,46)+wood(14,76,24,6)+wood(162,76,24,6)+wood(20,82,5,28)+wood(175,82,5,28));
+const shelf = svg(`<rect x="52" y="16" width="96" height="100" fill="none" stroke="#a0642a" stroke-width="7"/>`+line(52,50,148,50,"#a0642a",6)+line(52,84,148,84,"#a0642a",6)+`<rect x="62" y="30" width="14" height="20" fill="#c0392b"/><rect x="80" y="36" width="12" height="14" fill="#2f80ed"/><rect x="110" y="64" width="22" height="20" fill="#e6a117"/><rect x="66" y="98" width="30" height="18" fill="#2f8f5b"/>`);
+const hanger = `<path d="M100 30 Q100 22 107 22 Q114 22 114 29 Q114 35 100 40 L58 62 H142 L100 40" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round"/>`;
+const dress = svg(hanger+`<path d="M82 62 H118 L112 84 L138 120 H62 L88 84Z" fill="#d6336c"/>`+line(88,84,112,84));
+const shirtP = `<path d="M70 28 L90 18 Q100 30 110 18 L130 28 L152 54 L134 64 L128 52 V108 H72 V52 L66 64 L48 54 Z" fill="#2f80ed"/>`;
+const shirt = svg(shirtP);
+const pants = svg(`<path d="M68 16 H132 L138 114 H108 L100 56 L92 114 H62Z" fill="#2b3a67"/>`+line(68,26,132,26));
+const skirtP = `<path d="M78 24 H122 L148 112 H52Z" fill="#16a085"/><rect x="78" y="20" width="44" height="8" fill="#0b6b58"/>`;
+const skirt = svg(skirtP);
+const setP = svg(`<g transform="translate(-6,-6) scale(.62)">${shirtP}</g><g transform="translate(78,52) scale(.6)">${skirtP}</g>`);
+const alter = svg(`<path d="M40 90 Q70 50 100 90 T160 90" fill="none" stroke="#e67e22" stroke-width="4" stroke-dasharray="8 6" stroke-linecap="round"/><circle cx="52" cy="48" r="12" fill="none" stroke="#c0392b" stroke-width="3"/><circle cx="82" cy="48" r="12" fill="none" stroke="#c0392b" stroke-width="3"/>`+line(60,56,120,30,"#555",3)+line(74,56,122,40,"#555",3));
+
+const S = {
+  marcenaria:{t:"Marcenaria",d:"Móveis feitos sob medida, do projeto à instalação, no tamanho e no estilo da sua casa.",cover:wardrobe,items:[
+    ["Guarda-roupa planejado","Portas de correr ou de abrir, com divisórias sob medida.",wardrobe],
+    ["Cozinha planejada","Armários aéreos e inferiores aproveitando cada espaço.",kitchen],
+    ["Camas e cabeceiras","Camas de madeira maciça ou MDF, para todos os tamanhos.",bed],
+    ["Mesas e cadeiras","Mesas de jantar, de centro e bancadas personalizadas.",table],
+    ["Estantes e nichos","Prateleiras e estantes para sala, escritório e quarto.",shelf]]},
+  sobrancelhas:{t:"Design de Sobrancelhas",d:"Sobrancelhas desenhadas de acordo com o formato do seu rosto, com acabamento delicado.",cover:brow("M48 56 Q100 18 152 50"),items:[
+    ["Design clássico","Mapeamento e retirada dos fios para um arco harmônico.",brow("M48 56 Q100 18 152 50")],
+    ["Design com henna","Preenchimento com henna para mais cor e definição.",brow("M48 56 Q100 18 152 50",15,'<path d="M48 56 Q100 18 152 50" fill="none" stroke="#b5471f" stroke-width="5" opacity=".5" stroke-linecap="round"/>')],
+    ["Brow lamination","Fios alinhados para cima, com efeito de volume.",svg([60,75,90,105,120,135].map((x,i)=>line(x,54,x+10+i*2,32+i*2,"#6b3f1d",5)).join("")+eye(92))],
+    ["Reto e natural","Linha mais reta e suave, para um visual leve.",brow("M50 52 Q100 40 150 48",8)],
+    ["Acabamento e tintura","Cor e acabamento para valorizar o olhar.",brow("M50 56 Q100 28 150 54",6)]]},
+  cilios:{t:"Cílios",d:"Extensão de cílios para um olhar marcante, com aplicação segura e duradoura.",cover:lashes(7,22),items:[
+    ["Fio a fio","Um fio por cílio natural, para um resultado elegante.",lashes(7,20)],
+    ["Volume russo","Leques de fios finos para um olhar bem preenchido.",lashes(13,26,2.5)],
+    ["Efeito natural","Comprimento curto, discreto para o dia a dia.",lashes(6,12)],
+    ["Olhar marcante","Fios mais longos para ocasiões especiais.",lashes(9,32)],
+    ["Manutenção","Reposição dos fios para manter o olhar sempre bonito.",lashes(10,18,2.5)]]},
+  roupas:{t:"Roupas",d:"Peças com estilo e conforto para o seu dia a dia e para ocasiões especiais.",cover:dress,items:[
+    ["Vestidos","Modelos para festas, trabalho e passeio.",dress],
+    ["Blusas e camisas","Peças versáteis para combinar com tudo.",shirt],
+    ["Calças","Corte confortável e caimento certinho.",pants],
+    ["Saias","Curtas, midi ou longas, do seu jeito.",skirt],
+    ["Conjuntos","Looks completos, prontos para vestir.",setP]]}
+};
+const keys = Object.keys(S);
+document.getElementById("services").innerHTML = keys.map(k=>`<a class="card" href="#${k}">${S[k].cover}<h3>${S[k].t}</h3><p>${S[k].d}</p><span class="go">Ver catálogo →</span></a>`).join("");
+
+const IG = {sobrancelhas:"https://www.instagram.com/arynaabreusobrancelhas",cilios:"https://www.instagram.com/veronicanogueiraaa",roupas:"https://www.instagram.com/bella_vibe_tshirt"};
+function route(){
+  const k = location.hash.slice(1);
+  const home = document.getElementById("home"), cat = document.getElementById("catalog");
+  if (S[k]) {
+    const s = S[k];
+    document.getElementById("cat-title").textContent = s.t;
+    document.getElementById("cat-desc").textContent = s.d;
+    document.getElementById("items").innerHTML = s.items.map(i=>`<div class="card">${i[2]}<h3>${i[0]}</h3><p>${i[1]}</p></div>`).join("");
+    const wa = document.getElementById("cat-wa"); const isM = k === "marcenaria"; wa.hidden = false; wa.href = isM ? "https://wa.me/5585987157615?text=" + encodeURIComponent("Olá! Vi o catálogo de Marcenaria e gostaria de um orçamento.") : IG[k]; wa.textContent = isM ? "Chamar no WhatsApp" : "Ver no Instagram";
+    home.hidden = true; cat.hidden = false;
+    document.title = s.t + " | Nossos Trabalhos";
+    window.scrollTo(0,0);
+  } else {
+    home.hidden = false; cat.hidden = true;
+    document.title = "Nossos Trabalhos | Catálogo";
+    if (k === "contato") document.getElementById("contato").scrollIntoView();
+  }
+}
+window.addEventListener("hashchange", route);
+route();
+</script>
+</body>
+</html>
